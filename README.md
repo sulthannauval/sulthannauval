@@ -1,6 +1,6 @@
 # Hi, I'm Sulthan
 
-I build AI agents people can hand real work to. Rust and TypeScript, mostly.
+I build AI products, backend to browser. Rust and TypeScript, mostly.
 
 ```toml
 # ~/.claw/agents/sulthan.toml
@@ -18,22 +18,29 @@ reply_in_groups = "only when addressed"   # I shipped this rule. I also follow i
 
 ## What I'm running right now
 
-**[RantAIClaw](https://github.com/RantAI-dev/RantAIClaw)**, a Rust runtime for AI employees. I build these parts of it:
+**[RantAI-Claw](https://github.com/RantAI-dev/RantAIClaw)**, a Rust runtime for AI employees. I build these parts of it:
 
 - `channels`: the agent lives in Telegram, Discord, Slack, WhatsApp and Lark. In group chats it only talks when someone mentions it.
 - `memory`: every conversation keeps its own notes, so group guests can't read the owner's diary.
 - `skills`: install, update and remove ClawHub skills from the CLI, TUI or web. A tampered download fails the SHA-256 check and never loads.
 - `scheduler`: jobs you can pause, edit and rerun, or just ask for one in chat.
+- `approvals`: the agent asks before it runs anything risky. Group guests only get the tools the owner allows.
+
+**[RantAI-Lakehouse](https://github.com/RantAI-dev/RantAI-Lakehouse)**, a data lakehouse with its own dashboards. I build these parts of it:
+
+- `copilot`: ask for a chart, a filter or a weekly PDF report in chat, and it builds it. It still asks before sharing anything.
+- `query-studio`: a SQL editor for ClickHouse and Trino. It autocompletes your columns, saves your queries, and explains why your SQL broke.
 
 ## Before that
 
-**[RantAI Agents](https://github.com/RantAI-dev/RantAI-Agents)**, an agent platform in TypeScript:
+**[RantAI-Agents](https://github.com/RantAI-dev/RantAI-Agents)**, an agent platform in TypeScript:
 
 - a visual workflow builder with 28 node types, so teams automate AI work without code
 - 12 chat artifact types (PDF, PPTX, XLSX, notebooks, React apps), with validators that reject broken LLM output
 
 ## Side quests
 
+- **Jatahin!**: a personal finance app for exactly one user, me. Monthly budgets, savings kept apart, recurring bills, and an Android build that reads e-money card balances over NFC. It replaced my old Google Sheets tracker.
 - **SugarCare**: a 1D CNN in TensorFlow that tells apart 13 types of diabetes from 10 clinical features, trained on 20K+ patient records. My Bangkit Academy capstone.
 - **IEEE AGERS 2025**: co-author of a paper on web-based DVB-T2 coverage mapping for Indonesia, using the ITU-R P.1546-6 model.
 
@@ -55,12 +62,10 @@ Hot take, open to debate:
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=rust,ts,js,py,c,nextjs,react,tailwind,nodejs,bun,prisma&perline=11" alt="Languages and frameworks" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=sqlite,postgres,docker,kubernetes,gcp,githubactions,tensorflow,git,linux&perline=11" alt="Data, infra and tools" />
+  <img src="https://skillicons.dev/icons?i=rust,ts,py,c,nextjs,react,postgres,sqlite,tensorflow,docker,kubernetes,git&perline=12" alt="Core stack" />
 </p>
 
-Also: Tokio, Axum, SurrealDB, Vercel AI SDK, RAG pipelines, Ollama.
+Also: Axum, Tokio, ClickHouse, Trino, LLMs, RAG.
 
 ## Uptime
 
