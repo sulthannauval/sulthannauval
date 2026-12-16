@@ -40,7 +40,11 @@ reply_in_groups = "only when addressed"   # I shipped this rule. I also follow i
 
 ## Side quests
 
-- **Jatahin!**: a personal finance app for exactly one user, me. Monthly budgets, savings kept apart, recurring bills, and an Android build that reads e-money card balances over NFC. It replaced my old Google Sheets tracker.
+Apps I built for myself and still run. Only Jatahin! has public code; the others link to the live app.
+
+- **[Oⁿshi](https://onshi48.vercel.app)**: a fan-made replay site for free JKT48 lives on IDN Live. A worker records every free live with ffmpeg, joins lives cut by a dropped connection into one mp4, and replays the chat in sync. Web push per member, up to four lives at once. Next.js on Vercel, the worker on a VM that redeploys itself from CI.
+- **[Jatahin!](https://github.com/sulthannauval/jatahin)** ([live](https://jatahin-app.vercel.app)): a personal finance app for exactly one user, me. Monthly budgets, savings kept apart, recurring bills, and an Android build that reads e-money card balances over NFC. It replaced my old Google Sheets tracker.
+- **[Simpanin](https://simpanin-app.vercel.app)**: paste a TikTok, Instagram or X link, pick the slides you want, save them. Every extractor has a timeout and typed errors with plain messages, and a scheduled canary checks them against real posts.
 - **SugarCare**: a 1D CNN in TensorFlow that tells apart 13 types of diabetes from 10 clinical features, trained on 20K+ patient records. My Bangkit Academy capstone.
 - **IEEE AGERS 2025**: co-author of a paper on web-based DVB-T2 coverage mapping for Indonesia, using the ITU-R P.1546-6 model.
 
