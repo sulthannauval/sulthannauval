@@ -40,7 +40,7 @@ reply_in_groups = "only when addressed"   # I shipped this rule. I also follow i
 
 ## Side quests
 
-- **[Oⁿshi](https://onshi48.vercel.app)**: a fan-made site that records every free JKT48 live on IDN Live, so a missed one is never really missed. Rewind a running live to its first second, replay it with the chat and gifts in sync, watch up to four at once, and get a push when your favorite goes live.
+- **[Oⁿshi](https://onshi48.vercel.app)**: a fan-made site that records every free JKT48 live on IDN Live, so you can catch up on any live you missed. Rewind a running live to its first second, replay it with the chat and gifts in sync, watch up to four at once, and get a push when your favorite goes live.
 - **[Jatahin!](https://github.com/sulthannauval/jatahin)**: a personal finance app for exactly one user, me. Monthly budgets, savings kept apart, recurring bills, and an Android build that reads e-money card balances over NFC. It replaced my old Google Sheets tracker.
 - **[Simpanin](https://simpanin-app.vercel.app)**: paste a TikTok, Instagram or X link and save only the slides you pick, each as its own file in the original quality. Live photos come out in iPhone or Android format, and nothing is stored on a server.
 - **SugarCare**: a 1D CNN in TensorFlow that tells apart 13 types of diabetes from 10 clinical features, trained on 20K+ patient records. My Bangkit Academy capstone.
