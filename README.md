@@ -48,7 +48,7 @@ reply_in_groups = "only when addressed"   # I shipped this rule. I also follow i
 
 ## Long-term memory
 
-I came into software from machine learning: Computer Engineering at Telkom University (GPA 3.87) and the Bangkit Academy ML path. I joined RantAI as an intern in September 2025 and was promoted to junior engineer in April 2026. Before that I spent two years as a lab assistant teaching Python, C and AI practicums. In my last year I led 12 assistants, mentored a 50-member ML study group, and won "Most Favored Assistant" twice. Teaching is still the fastest way I know to find out whether I actually understand something.
+I came into software from machine learning: Computer Engineering at Telkom University (GPA 3.87) and the Bangkit Academy ML path. I joined RantAI as an intern in September 2025 and was promoted to junior engineer in April 2026. Before that I spent two years as a lab assistant teaching Python, C and AI practicums, and won "Most Favored Assistant" in both. In my last year I led 12 assistants and mentored a 50-member ML study group. Teaching is still the fastest way I know to find out whether I actually understand something.
 
 Hot take, open to debate:
 
